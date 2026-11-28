@@ -1,0 +1,78 @@
+# Stacks project reader
+
+The [Stacks project](https://stacks.math.columbia.edu/) at revision `a04446e` (28 July 2026) and its AI translations
+into French, Chinese (simplified), Japanese and Korean, as one web page per section, addressed by the Stacks tag.
+
+**Read it: https://kokunoyumeto.github.io/stacks-reader/**
+
+Not an official publication of the Stacks project, and not affiliated with it. The English is the upstream text; the
+four translations are AI-translated and have had no full human review.
+
+## What a page gives
+
+- The section in the chosen language, with every statement under its number and tag (`Lemma 10.53.6 (00JB)`), a link
+  to the official page of each tag, and a "cite" control with the tag's address in this language and in any language.
+- The chapter's contents and the list of chapters, previous and next section, and a language menu that keeps the place.
+- Search over the whole text in each language ([Pagefind](https://pagefind.app/)).
+- Addresses: `/{lang}/tag/{TAG}/` for a chapter or section; any tag through `/{lang}/tag/?{TAG}`, or `/tag/?{TAG}` in
+  the reader's own language. `lang` is `en`, `fr`, `zh-hans`, `ja` or `ko`.
+- Citations of EGA, SGA, FGA and related works (Tôhoku, FAC, Verdier's thesis) link into
+  [the French school of algebraic geometry](https://kokunoyumeto.github.io/ega-fga-sga/), the site of their
+  transcriptions and translations, in every language: 94 at the cited statement, 40 at its exposé or section, 34 at the
+  work.
+
+## Sources
+
+| Language | Repository | Version |
+|---|---|---|
+| English | [stacks/stacks-project](https://github.com/stacks/stacks-project) | [`a04446e`](https://github.com/stacks/stacks-project/tree/a04446e57ec1fbc252a871afcec7752fb2807b14) (28 July 2026) |
+| French | [KokunoYumeto/stacks-fr](https://github.com/KokunoYumeto/stacks-fr) | `fr-2026.09.30-faithful116-r1` |
+| Chinese (simplified) | [KokunoYumeto/stacks-zh-hans-cn](https://github.com/KokunoYumeto/stacks-zh-hans-cn) | `zh-hans-cn-2026.09.21-normalization-r1` |
+| Japanese | [KokunoYumeto/stacks-ja-jp](https://github.com/KokunoYumeto/stacks-ja-jp) | `ja-jp-2026.09.19-full116-r1` |
+| Korean | [KokunoYumeto/stacks-ko-kr](https://github.com/KokunoYumeto/stacks-ko-kr) | `ko-kr-2026.10.08-source-fidelity-r1` |
+
+The Chinese translation has no chapter for the licence; there the English is shown, with a notice.
+
+## Authors
+
+- **The Stacks project:** Johan de Jong and the contributors listed in
+  [CONTRIBUTORS](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/CONTRIBUTORS).
+- **The translations** (as each repository states them): French, OpenAI Codex, GPT-5.6 Sol at effort Ultra, restoration
+  by GPT-6.1 Sol at effort Ultra; Chinese, OpenAI Codex, GPT-5.6 Sol at effort Ultra; Japanese, OpenAI Codex, GPT-5.6
+  Sol at effort Ultra (the repository names no model; this is from the records of the runs that made it); Korean,
+  OpenAI Codex, GPT-5.6 Sol at effort Ultra, with the revision of 8 October 2026 by GPT-6 Astra at effort Ultra.
+- **This edition** (the conversion into section pages, the navigation, the citation links, the search and the checks):
+  AI-produced by Claude Opus 5.5 (Anthropic) at effort max.
+
+## Checks (28 November 2026)
+
+- Tags: every tag of `tags/tags` at `a04446e` that names text in a chapter (all but the book's nine part headings) has
+  its anchor in every language (the Chinese licence chapter aside);
+  each language's labels equal upstream's; no anchor twice on a page; every internal reference resolves.
+- Numbers: 198 of 200 sampled statements carry the same number as on the official site; the two others are explained
+  (one fixed; one section newer than the official site's last update, which shifts its chapter's later numbers by one).
+- Citations: the measurement of the French-school citations is reproduced by the build (230 citations: 94 to a
+  statement, 40 to a unit, 95 to a work, 1 unresolved); in every translation the citations stand in the same order with
+  the same keys as in the English, so the English resolution carries over.
+- Licence: every page carries its status line and licence sentence; `COPYING` is upstream's, byte for byte; the
+  licence's conditions for modified versions were read against the site (title page, History).
+
+## Licence
+
+The text, in every language: GNU Free Documentation License, version 1.2 or any later version, with no Invariant
+Sections, no Front-Cover Texts and no Back-Cover Texts. The notice of the Stacks project, its licence and the History
+of the versions are on the site's [title page](https://kokunoyumeto.github.io/stacks-reader/) and
+[History](https://kokunoyumeto.github.io/stacks-reader/history/) page. Software used by the pages: MathJax (Apache 2.0),
+XyJax-v3 (MIT, loaded from jsDelivr), Pagefind (MIT); their notices are in `THIRD-PARTY.txt` on the site.
+
+This repository's own files (this README and the workflow) are dedicated to the public domain under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+## How it is published
+
+The site is built locally from the pinned sources and handed to GitHub Pages as a release asset by
+[`.github/workflows/pages.yml`](.github/workflows/pages.yml), which deletes the release after deploying it.
+
+## Support
+
+[GitHub Sponsors](https://github.com/sponsors/KokunoYumeto)
