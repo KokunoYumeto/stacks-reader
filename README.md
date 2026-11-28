@@ -21,6 +21,23 @@ four translations are AI-translated and have had no full human review.
   transcriptions and translations, in every language: 94 at the cited statement, 40 at its exposé or section, 34 at the
   work.
 
+## Suggestions (AI)
+
+A separate section, [Suggestions (AI)](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/), shows what the
+[AI-integrated Stacks edition](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts) (commit `80b6208b`)
+proposes for the Stacks text:
+
+- 2,301 suggested corrections, each attached to the tag whose text it would change, with the passage as it stands,
+  the suggested text, the reason, the review and the patch;
+- 461 suggested additions (statements and proofs written from FGA, GAGA, FAC, Illusie's *Complexe cotangent et
+  déformations*, EGA and SGA), each placed after the tag it would follow, and 210 expanded statements.
+
+Every page of that section carries the banner "AI-written suggestion. This is not part of the Stacks project and has
+not been reviewed by its maintainers." The pages of the Stacks text show nothing of it beyond one entry in the header.
+The corrections were found by OpenAI Codex, GPT-5.6 Sol at effort Ultra, while translating the Stacks project, and
+integrated by GPT-6 Astra at effort Ultra; the additions were written mostly by GPT-6 Astra at effort Ultra, some by
+GPT-5.6 Sol at effort Ultra and checked by GPT-6 Astra, as that repository states.
+
 ## Sources
 
 | Language | Repository | Version |
@@ -58,6 +75,10 @@ The Chinese translation has no chapter for the licence; there the English is sho
   left untypeset and no unknown command. The first full run found 135 pages with problems: commands the sources use
   inside formulas that MathJax lacks (`\linebreak[0]` and a few others, now defined), and four formulas the Japanese and
   Korean translations write in plain TeX (now converted); those pages and every page with a diagram were checked again.
+- Suggestions (AI): every correction (2,301) and every addition or expanded statement (671) is on its page in each
+  language, each page with the banner and none with a tag or a Stacks number of its own; every difference between the
+  AI-integrated edition and the Stacks text with the corrections applied belongs to one of them; the 3,355 pages of
+  additions and expanded statements typeset without error.
 - Licence: every page carries its status line and licence sentence; `COPYING` is upstream's, byte for byte; the
   licence's conditions for modified versions were read against the site (title page, History).
 
