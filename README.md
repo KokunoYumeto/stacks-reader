@@ -54,6 +54,10 @@ The Chinese translation has no chapter for the licence; there the English is sho
 - Citations: the measurement of the French-school citations is reproduced by the build (230 citations: 94 to a
   statement, 40 to a unit, 95 to a work, 1 unresolved); in every translation the citations stand in the same order with
   the same keys as in the English, so the English resolution carries over.
+- Typesetting: all 17,070 pages typeset in headless Chrome (MathJax 3.2.2 with XyJax) with no MathJax error, no formula
+  left untypeset and no unknown command. The first full run found 135 pages with problems: commands the sources use
+  inside formulas that MathJax lacks (`\linebreak[0]` and a few others, now defined), and four formulas the Japanese and
+  Korean translations write in plain TeX (now converted); those pages and every page with a diagram were checked again.
 - Licence: every page carries its status line and licence sentence; `COPYING` is upstream's, byte for byte; the
   licence's conditions for modified versions were read against the site (title page, History).
 
