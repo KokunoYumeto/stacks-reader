@@ -20,8 +20,8 @@ four translations are AI-translated and have had no full human review.
   the reader's own language. `lang` is `en`, `fr`, `zh-hans`, `ja` or `ko`.
 - Citations of EGA, SGA, FGA and related works (Tôhoku, FAC, Verdier's thesis) link into
   [the French school of algebraic geometry](https://kokunoyumeto.github.io/ega-fga-sga/), the site of their
-  transcriptions and translations, in every language: 94 at the cited statement, 40 at its exposé or section, 34 at the
-  work.
+  transcriptions and translations, in every language: 112 at the cited statement, 22 at its exposé or section, 34 at the
+  work (since 30 Nov 2026, when that site's SGA 4 gained its statements' anchors; 94 and 40 before).
 
 ## Suggestions (AI)
 
