@@ -15,7 +15,7 @@ four translations are AI-translated and have had no full human review.
 - The chapter's contents and the list of chapters, previous and next section, and a language menu that keeps the place.
 - Search over the whole text in each language ([Pagefind](https://pagefind.app/) 1.6.0 since 30 Nov 2026: titles weigh
   most, accents may be left out (`etale` finds `étale`), and Chinese and Japanese queries need no spaces; the version
-  before it lost results for some words).
+  before it lost results for some words). The results are set in the site's colours, so they read in the dark theme.
 - Addresses: `/{lang}/tag/{TAG}/` for a chapter or section; any tag through `/{lang}/tag/?{TAG}`, or `/tag/?{TAG}` in
   the reader's own language. `lang` is `en`, `fr`, `zh-hans`, `ja` or `ko`.
 - Citations of EGA, SGA, FGA and related works (Tôhoku, FAC, Verdier's thesis) link into
