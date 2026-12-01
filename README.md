@@ -34,10 +34,15 @@ proposes for the Stacks text:
 - 461 suggested additions (statements and proofs written from FGA, GAGA, FAC, Illusie's *Complexe cotangent et
   déformations*, EGA and SGA), each placed after the tag it would follow, and 210 expanded statements.
 
+Since 1 December 2026 every addition has a permanent tag of that edition's own, such as
+[Tag AS 0001](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/as/0001/)
+([all 534](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/as/)). They are not tags of the Stacks project.
+
 Since 30 November 2026 the section also has [New results beside the chapters](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/results/):
-143 statements of 14 papers of this project, listed under the chapter of the Stacks project beside which they would
+198 statements of 20 works of this project, listed under the chapter of the Stacks project beside which they would
 stand, each opening with its proof and its record of checks on the [web edition of the workbenches](https://kokunoyumeto.github.io/workbenches/)
-(results and places by GPT-6 Astra, ChatGPT Pro mode; AI-checked, as recorded with each statement).
+(AI-written and AI-checked, as recorded with each statement; the places by GPT-6 Astra, ChatGPT Pro mode, for the papers of two series, and by Claude Opus 5.5 at
+effort max, on reading the statements, for the others).
 
 Every page of that section carries the banner "AI-written suggestion. This is not part of the Stacks project and has
 not been reviewed by its maintainers." The pages of the Stacks text show nothing of it beyond one entry in the header.
