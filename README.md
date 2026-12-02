@@ -20,8 +20,9 @@ four translations are AI-translated and have had no full human review.
   the reader's own language. `lang` is `en`, `fr`, `zh-hans`, `ja` or `ko`.
 - Citations of EGA, SGA, FGA and related works (Tôhoku, FAC, Verdier's thesis) link into
   [the French school of algebraic geometry](https://kokunoyumeto.github.io/ega-fga-sga/), the site of their
-  transcriptions and translations, in every language: 112 at the cited statement, 22 at its exposé or section, 34 at the
-  work (since 30 Nov 2026, when that site's SGA 4 gained its statements' anchors; 94 and 40 before).
+  transcriptions and translations, in every language: 135 at the cited statement, 24 at its exposé or section, 9 at the
+  work (2 Dec 2026, when more of the Stacks project's ways of writing a citation were read: 117, 23 and 28 on 1 Dec;
+  94 at the statement and 40 at the exposé before 30 Nov 2026, when that site's SGA 4 gained its statements' anchors).
 
 ## Suggestions (AI)
 
@@ -80,8 +81,8 @@ The Chinese translation has no chapter for the licence; there the English is sho
   each language's labels equal upstream's; no anchor twice on a page; every internal reference resolves.
 - Numbers: 198 of 200 sampled statements carry the same number as on the official site; the two others are explained
   (one fixed; one section newer than the official site's last update, which shifts its chapter's later numbers by one).
-- Citations: the measurement of the French-school citations is reproduced by the build (230 citations: 94 to a
-  statement, 40 to a unit, 95 to a work, 1 unresolved); in every translation the citations stand in the same order with
+- Citations: the measurement of the French-school citations is reproduced by the build (230 citations: 135 to a
+  statement, 24 to a unit, 70 to a work, 1 unresolved); in every translation the citations stand in the same order with
   the same keys as in the English, so the English resolution carries over.
 - Typesetting: all 17,070 pages typeset in headless Chrome (MathJax 3.2.2 with XyJax) with no MathJax error, no formula
   left untypeset and no unknown command. The first full run found 135 pages with problems: commands the sources use
