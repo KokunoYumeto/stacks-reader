@@ -41,7 +41,7 @@ Since 1 December 2026 every addition has a permanent tag of that edition's own, 
 Since 4 December 2026 they include 4904 results of this project placed beside the Stacks chapters they extend (the
 edition's [additions chapters](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/main/extensions/ADDITIONS.md),
 assembled from the [results library](https://kokunoyumeto.github.io/results-library/)): each such tag's page leads to the
-result's typeset statement and proof in the library. A result there gets its tag once the library's cleanup has read
+result's typeset statement and proof in the library and names the models that produced and cleaned it. A result there gets its tag once the library's cleanup has read
 its chapter; 538 more wait for it.
 
 Since 30 November 2026 the section also has [New results beside the chapters](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/results/):
