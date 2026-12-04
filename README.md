@@ -8,6 +8,14 @@ into French, Chinese (simplified), Japanese and Korean, as one web page per sect
 Not an official publication of the Stacks project, and not affiliated with it. The English is the upstream text; the
 four translations are AI-translated and have had no full human review.
 
+**Two different things.** This reader is the Stacks project itself: its text as the Stacks project wrote it, in English, and
+AI translations of that same text into four languages. Nothing AI-written is mixed into it. The
+[AI-integrated Stacks edition](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts) is a separate work, in English only: the Stacks text with about 2,300
+AI-suggested corrections and AI-written additions (from the classical sources, and results of this project's research
+beside the chapters they extend). This reader shows the edition's corrections and additions only in its own section,
+Suggestions (AI), whose pages are in English in every language. A website for reading the edition as a whole is in
+preparation.
+
 ## What a page gives
 
 - The section in the chosen language, with every statement under its number and tag (`Lemma 10.53.6 (00JB)`), a link
