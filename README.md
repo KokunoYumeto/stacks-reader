@@ -45,12 +45,12 @@ proposes for the Stacks text:
 
 Since 1 December 2026 every addition has a permanent tag of that edition's own, such as
 [Tag AS 0001](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/as/0001/)
-([all 5438](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/as/)). They are not tags of the Stacks project.
-Since 4 December 2026 they include 4904 results of this project placed beside the Stacks chapters they extend (the
+([all 6807](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/as/)). They are not tags of the Stacks project.
+Since 4 December 2026 they include 5440 results of this project placed beside the Stacks chapters they extend (the
 edition's [additions chapters](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts/blob/main/extensions/ADDITIONS.md),
-assembled from the [results library](https://kokunoyumeto.github.io/results-library/)): each such tag's page leads to the
-result's typeset statement and proof in the library and names the models that produced and cleaned it. A result there gets its tag once the library's cleanup has read
-its chapter; 538 more wait for it.
+assembled from the [results library](https://kokunoyumeto.github.io/results-library/)) and the chapters and sections of those
+chapters: each result's tag page leads to its typeset statement and proof in the library and names the models that produced
+and cleaned it. The library's cleanup has read every chapter, so every result there has its tag.
 
 Since 30 November 2026 the section also has [New results beside the chapters](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/results/):
 410 statements of 28 works of this project, listed under the chapter of the Stacks project beside which they would
