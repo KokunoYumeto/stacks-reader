@@ -13,8 +13,8 @@ AI translations of that same text into four languages. Nothing AI-written is mix
 [AI-integrated Stacks edition](https://github.com/KokunoYumeto/unofficial-stacks-project-ai-drafts) is a separate work, in English only: the Stacks text with about 2,300
 AI-suggested corrections and AI-written additions (from the classical sources, and results of this project's research
 beside the chapters they extend). This reader shows the edition's corrections and additions only in its own section,
-Suggestions (AI), whose pages are in English in every language. A website for reading the edition as a whole is in
-preparation.
+Suggestions (AI), whose pages are in English in every language. The edition as a whole has its own website:
+https://kokunoyumeto.github.io/unofficial-stacks-project-ai-drafts/
 
 ## What a page gives
 
