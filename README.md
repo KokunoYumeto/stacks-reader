@@ -54,7 +54,7 @@ and cleaned it. The library's cleanup has read every chapter, so every result th
 
 Since 30 November 2026 the section also has [New results beside the chapters](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/results/):
 410 statements of 28 works of this project, listed under the chapter of the Stacks project beside which they would
-stand, each opening with its proof and its record of checks on the [web edition of the workbenches](https://kokunoyumeto.github.io/workbenches/)
+stand, each opening with its proof and its record of checks on the [web edition of the workbenches](https://kokunoyumeto.github.io/mathematics-workbenches/)
 (AI-written and AI-checked, as recorded with each statement; the places by GPT-6 Astra, ChatGPT Pro mode, for the papers of two series, and by Claude Opus 5.5 at
 effort max, on reading the statements, for the others).
 
