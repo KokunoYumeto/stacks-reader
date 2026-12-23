@@ -1,12 +1,17 @@
 # Stacks project reader
 
-The [Stacks project](https://stacks.math.columbia.edu/) at revision `a04446e` (28 July 2026) and its AI translations
+The [Stacks project](https://stacks.math.columbia.edu/) at revision `c304430` (17 December 2026) and its AI translations
 into French, Chinese (simplified), Japanese and Korean, as one web page per section, addressed by the Stacks tag.
 
 **Read it: https://kokunoyumeto.github.io/stacks-reader/**
 
 Not an official publication of the Stacks project, and not affiliated with it. The English is the upstream text; the
-four translations are AI-translated and have had no full human review.
+four translations are AI-translated.
+
+**New on 23 December 2026.** Between 8 and 17 December the Stacks project corrected 74 chapters, nearly always the
+mathematics. The English and all four translations here have these corrections: 854 passages changed, 202 new, 89 taken
+out, with 43 new tags. In the Chinese, Japanese and Korean the same term now has the same word in the whole text, and
+the four books have a glossary with sources, a page on notation and an index beside the English words (in their PDFs).
 
 **Two different things.** This reader is the Stacks project itself: its text as the Stacks project wrote it, in English, and
 AI translations of that same text into four languages. Nothing AI-written is mixed into it. The
@@ -39,7 +44,8 @@ A separate section, [Suggestions (AI)](https://kokunoyumeto.github.io/stacks-rea
 proposes for the Stacks text:
 
 - 2,301 suggested corrections, each attached to the tag whose text it would change, with the passage as it stands,
-  the suggested text, the reason, the review and the patch;
+  the suggested text, the reason, the review and the patch. The Stacks project has since made 31 of them itself and has
+  rewritten the passage of 15 others; these 46 stand in a part of their own;
 - 461 suggested additions (statements and proofs written from FGA, GAGA, FAC, Illusie's *Complexe cotangent et
   déformations*, EGA and SGA), each placed after the tag it would follow, and 210 expanded statements.
 
@@ -53,7 +59,7 @@ chapters: each result's tag page leads to its typeset statement and proof in the
 and cleaned it. The library's cleanup has read every chapter, so every result there has its tag.
 
 Since 30 November 2026 the section also has [New results beside the chapters](https://kokunoyumeto.github.io/stacks-reader/en/suggestions/results/):
-410 statements of 28 works of this project, listed under the chapter of the Stacks project beside which they would
+295 statements of 21 works of this project, listed under the chapter of the Stacks project beside which they would
 stand, each opening with its proof and its record of checks on the [web edition of the workbenches](https://kokunoyumeto.github.io/mathematics-workbenches/)
 (AI-written and AI-checked, as recorded with each statement; the places by GPT-6 Astra, ChatGPT Pro mode, for the papers of two series, and by Claude Opus 5.5 at
 effort max, on reading the statements, for the others).
@@ -68,43 +74,40 @@ GPT-5.6 Sol at effort Ultra and checked by GPT-6 Astra, as that repository state
 
 | Language | Repository | Version |
 |---|---|---|
-| English | [stacks/stacks-project](https://github.com/stacks/stacks-project) | [`a04446e`](https://github.com/stacks/stacks-project/tree/a04446e57ec1fbc252a871afcec7752fb2807b14) (28 July 2026) |
-| French | [KokunoYumeto/stacks-fr](https://github.com/KokunoYumeto/stacks-fr) | `fr-2026.09.30-faithful116-r1` |
-| Chinese (simplified) | [KokunoYumeto/stacks-zh-hans-cn](https://github.com/KokunoYumeto/stacks-zh-hans-cn) | `zh-hans-cn-2026.09.21-normalization-r1` |
-| Japanese | [KokunoYumeto/stacks-ja-jp](https://github.com/KokunoYumeto/stacks-ja-jp) | `ja-jp-2026.09.19-full116-r1` |
-| Korean | [KokunoYumeto/stacks-ko-kr](https://github.com/KokunoYumeto/stacks-ko-kr) | `ko-kr-2026.10.08-source-fidelity-r1` |
-
-The Chinese translation has no chapter for the licence; there the English is shown, with a notice.
+| English | [stacks/stacks-project](https://github.com/stacks/stacks-project) | [`c304430`](https://github.com/stacks/stacks-project/tree/c304430680067bbf297f5de395d173e0d2e42e3a) (17 December 2026) |
+| French | [KokunoYumeto/stacks-fr](https://github.com/KokunoYumeto/stacks-fr) | `fr-2026.12.23-c304430-r1` |
+| Chinese (simplified) | [KokunoYumeto/stacks-zh-hans-cn](https://github.com/KokunoYumeto/stacks-zh-hans-cn) | `zh-hans-cn-2026.12.23-c304430-r1` |
+| Japanese | [KokunoYumeto/stacks-ja-jp](https://github.com/KokunoYumeto/stacks-ja-jp) | `ja-jp-2026.12.23-c304430-r1` |
+| Korean | [KokunoYumeto/stacks-ko-kr](https://github.com/KokunoYumeto/stacks-ko-kr) | `ko-kr-2026.12.23-c304430-r1` |
 
 ## Authors
 
 - **The Stacks project:** Johan de Jong and the contributors listed in
-  [CONTRIBUTORS](https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/CONTRIBUTORS).
-- **The translations** (as each repository states them): French, OpenAI Codex, GPT-5.6 Sol at effort Ultra, restoration
-  by GPT-6.1 Sol at effort Ultra; Chinese, OpenAI Codex, GPT-5.6 Sol at effort Ultra; Japanese, OpenAI Codex, GPT-5.6
-  Sol at effort Ultra (the repository names no model; this is from the records of the runs that made it); Korean,
-  OpenAI Codex, GPT-5.6 Sol at effort Ultra, with the revision of 8 October 2026 by GPT-6 Astra at effort Ultra.
-- **This edition** (the conversion into section pages, the navigation, the citation links, the search and the checks):
-  AI-produced by Claude Opus 5.5 (Anthropic) at effort max.
+  [CONTRIBUTORS](https://github.com/stacks/stacks-project/blob/c304430680067bbf297f5de395d173e0d2e42e3a/CONTRIBUTORS).
+- **The translations** (as each repository states them): the first translations into all four languages by OpenAI Codex,
+  GPT-5.6 Sol at effort ultra (for the Japanese, from the records of the runs that made it); the French restored and
+  assembled by GPT-6.1 Sol at effort ultra (30 September 2026); the Korean revised by GPT-6 Astra at effort ultra
+  (8 October 2026). The editions of 23 December 2026 by Claude Opus 5.6 (Anthropic): the changed passages translated and
+  read again at effort high, the choice of words, the typesetting and the checks at effort max.
+- **This reader** (the conversion into section pages, the navigation, the citation links, the search and the checks):
+  AI-produced by Claude Opus 5.5 at effort max; brought to the state of 23 December 2026 by Claude Opus 5.6 at effort max.
 
-## Checks (28 November 2026)
+## Checks (23 December 2026)
 
-- Tags: every tag of `tags/tags` at `a04446e` that names text in a chapter (all but the book's nine part headings) has
-  its anchor in every language (the Chinese licence chapter aside);
-  each language's labels equal upstream's; no anchor twice on a page; every internal reference resolves.
-- Numbers: 198 of 200 sampled statements carry the same number as on the official site; the two others are explained
-  (one fixed; one section newer than the official site's last update, which shifts its chapter's later numbers by one).
+- Tags: every tag of `tags/tags` at `c304430` that names text in a chapter (all but the book's nine part headings) has
+  its anchor in every language; each language's labels equal upstream's; no anchor twice on a page; every internal
+  reference resolves.
 - Citations: the measurement of the French-school citations is reproduced by the build (230 citations: 135 to a
   statement, 24 to a unit, 70 to a work, 1 unresolved); in every translation the citations stand in the same order with
   the same keys as in the English, so the English resolution carries over.
-- Typesetting: all 17,070 pages typeset in headless Chrome (MathJax 3.2.2 with XyJax) with no MathJax error, no formula
-  left untypeset and no unknown command. The first full run found 135 pages with problems: commands the sources use
-  inside formulas that MathJax lacks (`\linebreak[0]` and a few others, now defined), and four formulas the Japanese and
-  Korean translations write in plain TeX (now converted); those pages and every page with a diagram were checked again.
+- Typesetting: all 17,090 pages, and the 3,355 pages of additions and expanded statements, typeset in headless Chrome
+  (MathJax 3.2.2 with XyJax) with no MathJax error, no formula left untypeset and no unknown command.
 - Suggestions (AI): every correction (2,301) and every addition or expanded statement (671) is on its page in each
   language, each page with the banner and none with a tag or a Stacks number of its own; every difference between the
-  AI-integrated edition and the Stacks text with the corrections applied belongs to one of them; the 3,355 pages of
-  additions and expanded statements typeset without error.
+  AI-integrated edition and the Stacks text with the corrections applied belongs to one of them.
+- Numbers (28 November 2026): 198 of 200 sampled statements carried the same number as on the official site; the two
+  others were explained (one fixed; one section newer than the official site's last update then, which shifted its
+  chapter's later numbers by one).
 - Licence: every page carries its status line and licence sentence; `COPYING` is upstream's, byte for byte; the
   licence's conditions for modified versions were read against the site (title page, History).
 
